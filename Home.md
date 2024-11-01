@@ -1,5 +1,3 @@
-# Sardinia - Independent Project
-
 # Sardinia - Sampler Splicer
 
 Dominic Frugoli
