@@ -118,3 +118,5 @@ August 2024 - Present
 > - Add writeup to portfolio website
 > - Present it to friends and professors
 > - Any last requirements for Visda
+
+---
