@@ -1,16 +1,10 @@
 # Sardinia - Independent Project
 
-Tags: Circuits, Daisy, Design, Hardware, Programming
-
-![Sardinia_2dMockup.png](Sardinia%20-%20Independent%20Project%2024255e64caba44d3b6232d27743844be/Sardinia_2dMockup.png)
-
 # Sardinia - Sampler Splicer
 
 Dominic Frugoli
 
 August 2024 - Present
-
----
 
 ---
 
@@ -22,32 +16,27 @@ August 2024 - Present
 
 ## Project Task Board
 
-[Project Task Board](Sardinia%20-%20Independent%20Project%2024255e64caba44d3b6232d27743844be/Project%20Task%20Board%20e8efb4e49dd0408f80fd84d587f837cf.csv)
 
 ---
 
 ## Code Repository
 
-[https://github.com/dominicfrugoli/sardinia](https://github.com/dominicfrugoli/sardinia)
 
 ---
 
 ## Daily Work Records
 
-[Daily Work Records](Sardinia%20-%20Independent%20Project%2024255e64caba44d3b6232d27743844be/Daily%20Work%20Records%201225ff250dfc4099bbdd155217ae8e97.csv)
 
 ---
 
 ## Research
 
-[Project Research](Sardinia%20-%20Independent%20Project%2024255e64caba44d3b6232d27743844be/Project%20Research%2049aade9356d94e9aa75f6a6e3c7743cb.csv)
 
 ---
 
-## Build Timeline - Current Week: 9
+## Build Timeline
 
 <aside>
-<img src="https://www.notion.so/icons/code_yellow.svg" alt="https://www.notion.so/icons/code_yellow.svg" width="40px" />
 
 **Weeks 1-5 | Ideation and Programming**
 
@@ -77,7 +66,6 @@ August 2024 - Present
 > - Start recording breadboard schematics if time allows to make PCB design easier
 
 <aside>
-<img src="https://www.notion.so/icons/computer-chip_green.svg" alt="https://www.notion.so/icons/computer-chip_green.svg" width="40px" />
 
 **Weeks 6-10 | PCB and Hardware Design**
 
@@ -107,7 +95,6 @@ August 2024 - Present
 > - This is when a lot of testing can be done for the usability
 
 <aside>
-<img src="https://www.notion.so/icons/screwdriver_purple.svg" alt="https://www.notion.so/icons/screwdriver_purple.svg" width="40px" />
 
 **Weeks 11-15 | Manufacturing and Documentation**
 
@@ -133,9 +120,3 @@ August 2024 - Present
 > - Add writeup to portfolio website
 > - Present it to friends and professors
 > - Any last requirements for Visda
-
----
-
-## Gallery
-
-[Image Gallery](Sardinia%20-%20Independent%20Project%2024255e64caba44d3b6232d27743844be/Image%20Gallery%200ed89f1341c14b2dbd6b6e5e693b4934.csv)
